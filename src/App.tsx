@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import {
   Activity, Bell, CalendarDays, ChartNoAxesCombined, CheckCircle2, Cloud,
   GraduationCap, Home, Mic, Monitor, NotebookText, Search, Send, Settings,
@@ -130,9 +130,9 @@ export default function App() {
   </div>;
 }
 
-function PanelTitle({icon,title,action,onClick}:{icon:React.ReactNode;title:string;action:string;onClick:()=>void}) {
+function PanelTitle({icon,title,action,onClick}:{icon:ReactNode;title:string;action:string;onClick:()=>void}) {
   return <div className="panel-title"><div>{icon}<b>{title}</b></div><button onClick={onClick}>{action} →</button></div>;
 }
-function Device({icon,name}:{icon:React.ReactNode;name:string}) {
+function Device({icon,name}:{icon:ReactNode;name:string}) {
   return <div className="device">{icon}<b>{name}</b><small>Setup needed</small></div>;
 }
